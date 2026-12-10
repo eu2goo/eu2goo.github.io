@@ -9,7 +9,9 @@ const papers = [
     "archival": 1,
     "url": "https://dl.acm.org/doi/10.1145/3799682.3841136",
     "id": 1,
-    "selected": true
+    "selected": true,
+    "date": "2026-11-08",
+    "endDate": ""
   },
   {
     "title": "Multimodal Forecasting for Commodity Prices Using Spectrogram-Based and Time Series Representations",
@@ -21,7 +23,9 @@ const papers = [
     "archival": 1,
     "url": "",
     "id": 2,
-    "selected": false
+    "selected": true,
+    "date": "2026-06-22",
+    "endDate": "2026-06-24"
   },
   {
     "title": "Early Prediction of Remaining ICU Length of Stay Using Variable-Wise Wavelet Spectrograms",
@@ -33,7 +37,9 @@ const papers = [
     "archival": 1,
     "url": "",
     "id": 3,
-    "selected": true
+    "selected": false,
+    "date": "2026-11-13",
+    "endDate": "2026-11-14"
   },
   {
     "title": "Vision-Language Model-Based In-Hospital Mortality Prediction Using Chest X-rays and Temporal EHR Tokens",
@@ -45,7 +51,9 @@ const papers = [
     "archival": 1,
     "url": "",
     "id": 4,
-    "selected": false
+    "selected": false,
+    "date": "2026-06-24",
+    "endDate": "2026-06-26"
   },
   {
     "title": "Transformer-Based Risk Estimation of HCC in Patients with Chronic Hepatitis B",
@@ -57,7 +65,9 @@ const papers = [
     "archival": 1,
     "url": "",
     "id": 5,
-    "selected": false
+    "selected": false,
+    "date": "2025-09-23",
+    "endDate": ""
   },
   {
     "title": "Fine-Grained Video Indexing and Retrieval with Vision-Language Models",
@@ -69,7 +79,9 @@ const papers = [
     "archival": 1,
     "url": "",
     "id": 6,
-    "selected": false
+    "selected": false,
+    "date": "2025-08-11",
+    "endDate": "2025-08-13"
   },
   {
     "title": "An Empirical Evaluation of Image-Based Stool Form and Color Assessment",
@@ -81,7 +93,9 @@ const papers = [
     "archival": 0,
     "url": "https://openreview.net/pdf?id=rMpIzY7VKP",
     "id": 7,
-    "selected": true
+    "selected": false,
+    "date": "2026-12-12",
+    "endDate": "2026-12-15"
   },
   {
     "title": "Patient-Level Prototype Composition for Auxiliary Supervision in Platelet-Based Cancer Classification",
@@ -93,7 +107,9 @@ const papers = [
     "archival": 0,
     "url": "https://openreview.net/pdf?id=30tNQEpAF5",
     "id": 8,
-    "selected": false
+    "selected": false,
+    "date": "2026-12-12",
+    "endDate": "2026-12-15"
   },
   {
     "title": "Reflections on Reliance on Medical AI and Human Responsibility",
@@ -105,7 +121,9 @@ const papers = [
     "archival": 0,
     "url": "",
     "id": 9,
-    "selected": false
+    "selected": false,
+    "date": "2026-10-24",
+    "endDate": ""
   },
   {
     "title": "When Source Is Implicit: Caption Provenance and Text Reliance in Vision-Language Models",
@@ -117,7 +135,9 @@ const papers = [
     "archival": 0,
     "url": "",
     "id": 10,
-    "selected": false
+    "selected": false,
+    "date": "2026-12-12",
+    "endDate": ""
   },
   {
     "title": "Cross-Modal Feedback for In-Hospital Mortality Prediction",
@@ -129,7 +149,9 @@ const papers = [
     "archival": 0,
     "url": "",
     "id": 11,
-    "selected": false
+    "selected": false,
+    "date": "2026-11-25",
+    "endDate": "2026-11-27"
   },
   {
     "title": "Missingness as Signal: Channel-Independent Spectrogram Learning for Clinical Time Series Prediction",
@@ -141,7 +163,9 @@ const papers = [
     "archival": 0,
     "url": "",
     "id": 12,
-    "selected": false
+    "selected": true,
+    "date": "2026-08-10",
+    "endDate": ""
   },
   {
     "title": "In-Context Learning-Based Prediction of 5-Year Hepatocellular Carcinoma Risk in Chronic Hepatitis B",
@@ -153,7 +177,9 @@ const papers = [
     "archival": 0,
     "url": "",
     "id": 13,
-    "selected": false
+    "selected": false,
+    "date": "2026-06-11",
+    "endDate": "2026-06-13"
   },
   {
     "title": "A Study on Pneumonia Diagnosis Model Using X-Ray Images on EfficientNet",
@@ -165,6 +191,8 @@ const papers = [
     "archival": 0,
     "url": "",
     "id": 14,
-    "selected": false
+    "selected": false,
+    "date": "2024-11-07",
+    "endDate": "2024-11-09"
   }
 ];
